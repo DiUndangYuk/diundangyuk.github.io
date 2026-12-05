@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DiundangYuk.id — Undangan digital yang terasa seperti kisahmu</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap">
+<style>
+:root{--bg:#fcfaf6;--alt:#f4f0e8;--ink:#1a1612;--mut:#6b645a;--card:#fff;--line:#e9e2d4;--gold:#c4a265;--dk:#1a1612;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15120f;--alt:#1a1612;--ink:#f4eee3;--mut:#b7ad9d;--card:#1f1b16;--line:#35302a;--dk:#0e0c0a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#15120f;--alt:#1a1612;--ink:#f4eee3;--mut:#b7ad9d;--card:#1f1b16;--line:#35302a;--dk:#0e0c0a;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px));height:100%}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;min-height:100%}
+.sf,h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:400;letter-spacing:-.02em;line-height:1.08}
+em{color:var(--gold)}
+.w{max-width:1100px;margin:auto;padding:0 20px}
+section{padding:72px 0}
+.eb{font:500 .72rem "DM Mono",monospace;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:12px}
+.eb:before{content:"";width:40px;height:1px;background:var(--gold)}
+h1{font-size:clamp(2.6rem,9vw,5rem);margin:18px 0}h2{font-size:clamp(2rem,6vw,3.2rem);margin:14px 0 18px}
+.lead{color:var(--mut);font-size:1.1rem;max-width:520px}
+.hd{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+body:before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:21}
+.hd .w{display:flex;align-items:center;gap:12px;height:68px}
+.lg{display:flex;align-items:center;gap:12px;font:1.45rem "Playfair Display",serif;color:var(--ink);text-decoration:none;flex:1}
+.lg i{width:40px;height:40px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-style:normal}
+.ib{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ink);display:grid;place-items:center;cursor:pointer;position:relative}
+.ib.d{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cnt{position:absolute;top:-4px;right:-4px;background:var(--gold);color:#fff;border-radius:99px;font-size:.65rem;min-width:18px;height:18px;display:grid;place-items:center}
+.nav{display:none;position:absolute;right:20px;top:72px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:10px;min-width:210px;box-shadow:0 12px 40px #0002}
+.nav.on{display:block}.nav a{display:block;padding:10px 14px;color:var(--ink);text-decoration:none;border-radius:12px}.nav a:hover{background:var(--alt)}
+.bt{display:inline-flex;align-items:center;gap:8px;padding:15px 28px;border-radius:99px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font:500 1rem inherit;font-family:inherit;text-decoration:none;cursor:pointer}
+.bt.g{background:none;color:var(--ink);border-color:var(--line)}.bt.au{background:#d7b974;border-color:#d7b974;color:#1a1612}.bt:disabled{opacity:.5}
+.ch{display:inline-flex;gap:8px;align-items:center;padding:8px 16px;border:1px solid var(--line);border-radius:99px;font-size:.9rem;color:var(--mut);background:none;font-family:inherit;cursor:pointer}
+.ch.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.hero .w{display:grid;gap:36px;align-items:center}
+@media(min-width:860px){.hero .w{grid-template-columns:1.05fr .95fr}}
+.hero .bs{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 22px}
+.art{position:relative;height:430px}
+.ph{position:absolute;right:0;top:0;width:78%;height:78%;border-radius:32px 32px 32px 90px;background:radial-gradient(circle at 58% 52%,#e8a9a0 0 5%,transparent 6%),radial-gradient(circle at 46% 60%,#6b8f5e 0 9%,transparent 10%),radial-gradient(circle at 72% 68%,#f2d1b3 0 6%,transparent 7%),linear-gradient(160deg,#d8c7a8,#8c6a52 60%,#4b3426)}
+.seal{position:absolute;left:4%;top:8%;width:118px;height:118px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;text-align:center;font:500 .6rem "DM Mono",monospace;letter-spacing:.25em;color:var(--gold);background:#fcfaf6cc;backdrop-filter:blur(6px);transform:rotate(-8deg);box-shadow:0 10px 30px #0002}
+.fc{position:absolute;left:0;bottom:0;width:74%;background:var(--card);border-radius:28px;padding:26px;box-shadow:0 20px 50px #0002}
+.fc h3{font-size:1.9rem;margin:10px 0 14px}.fc div:last-child{border-top:1px solid var(--line);padding-top:12px;display:flex;justify-content:space-between;color:var(--mut);font-size:.9rem}
+.flt{display:flex;gap:8px;overflow-x:auto;padding:4px 0 18px;margin-top:6px}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.dc{background:var(--card);border:1px solid var(--line);border-radius:26px;overflow:hidden;display:flex;flex-direction:column;transition:.2s}
+.dc.sel{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold)}
+.th{height:200px;display:grid;place-items:center;text-align:center;padding:16px}
+.th small{font:500 .62rem "DM Mono",monospace;letter-spacing:.3em;text-transform:uppercase;opacity:.85}
+.th b{display:block;font:400 2.1rem "Playfair Display",serif;margin:6px 0}
+.dc .bd{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.dc .r{display:flex;justify-content:space-between;align-items:center;color:var(--mut);font-size:.9rem}
+.hr{background:none;border:0;font-size:1.3rem;cursor:pointer;color:var(--gold)}
+.alt{background:var(--alt)}
+.fm{background:var(--card);border:1px solid var(--line);border-radius:32px;padding:clamp(20px,5vw,40px);margin-top:28px}
+.fm h3{font-size:1.7rem;margin:6px 0 16px;padding-bottom:16px;border-bottom:1px solid var(--line)}.fm fieldset{border:0;margin-bottom:28px}
+.fl{display:grid;gap:16px}@media(min-width:640px){.fl.two{grid-template-columns:1fr 1fr}}
+label{font-weight:600;font-size:.9rem;display:grid;gap:6px}
+input,select,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:14px 18px;width:100%}
+textarea{border-radius:22px;min-height:96px;resize:vertical}input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
+.pks{display:grid;gap:12px}@media(min-width:640px){.pks{grid-template-columns:repeat(3,1fr)}}
+.pk{border:1px solid var(--line);border-radius:22px;padding:16px;cursor:pointer;display:block;font-weight:400}
+.pk input{display:none}.pk:has(input:checked){border-color:var(--gold);box-shadow:0 0 0 2px var(--gold)}
+.pk b{display:block;font:400 1.3rem "Playfair Display",serif}.pk span{color:var(--mut);font-size:.85rem}.pk em{font-style:normal;font-weight:600}
+.tot{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding-top:6px}
+.tot strong{font:400 1.9rem "Playfair Display",serif}
+.ok{display:none}.ok.on{display:block}.ok h3{border:0;font-size:2rem}
+.bx{border:1px solid var(--line);border-radius:22px;padding:18px;margin:14px 0;background:var(--bg)}
+.bx pre{white-space:pre-wrap;font:.85rem/1.6 "DM Mono",monospace;color:var(--mut)}
+.bey,.q{background:var(--dk);color:#f4eee3;border-radius:36px;padding:clamp(28px,6vw,56px);position:relative;overflow:hidden;border:1px solid #2c261f}
+.bey:after{content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;border:1px solid #c4a2653a;border-radius:50%;box-shadow:0 0 0 70px #0000,0 0 0 71px #c4a2652a}
+.bey p{color:#b7ad9d;max-width:560px}.bey .ch{color:#e8e2d6;border-color:#4a4338}
+.bey .bs{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}.bey .bt.g{color:#f4eee3;border-color:#4a4338}
+.num{font:500 1.2rem "DM Mono",monospace;color:#d7b974;margin-top:22px}
+.q{margin-top:22px;background:radial-gradient(circle at 85% 20%,#5c4b2e,transparent 55%),var(--dk)}.q h3{font-size:clamp(1.7rem,5vw,2.6rem)}.q p{color:#b7ad9d;margin-top:20px}
+footer{padding:36px 0 56px;border-top:1px solid var(--line);color:var(--mut);font-size:.9rem}
+footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#ts{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,30px);background:var(--ink);color:var(--bg);padding:12px 22px;border-radius:99px;opacity:0;transition:.3s;z-index:40;pointer-events:none}#ts.on{opacity:1;transform:translate(-50%,0)}
+</style></head><body>
+<header class="hd"><div class="w"><a class="lg" href="#atas"><i>✦</i>DiundangYuk.id</a>
+<button class="ib d" id="cb" aria-label="Pesanan"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 8h14l-1 12H6zM9 8a3 3 0 0 1 6 0"/></svg><span class="cnt" id="cn" hidden>1</span></button>
+<button class="ib" id="mb" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav class="nav" id="nv"><a href="#katalog">Katalog</a><a href="#pesan">Pesan</a><a href="#custom">Desain custom</a><a href="#kontak">Kontak</a></nav></div></header>
+<main id="atas">
+<section class="hero"><div class="w"><div>
+<div class="eb">The art of your beginning</div>
+<h1>Undangan yang <em><i>terasa</i></em> seperti kisahmu.</h1>
+<p class="lead">Rancang momen pertama sebelum hari bahagia dimulai. Pilih desain digital yang indah, mudah dibagikan, dan dibuat untuk dikenang.</p>
+<div class="bs"><a class="bt" href="#katalog">Jelajahi katalog →</a><a class="bt g" href="#pesan">Pesan sekarang</a></div>
+<div><span class="ch">🛡 Revisi fleksibel</span> <span class="ch">🕒 Siap 24–48 jam</span></div></div>
+<div class="art"><div class="ph"></div><div class="seal">DESIGNED<br>WITH CARE</div>
+<div class="fc"><div class="eb" style="letter-spacing:.2em;font-size:.65rem">Nirwana · 01</div><h3>Make it beautifully yours.</h3><div>Royal gold · serif <span style="color:var(--gold)">♡</span></div></div></div></div></section>
+
+<section id="katalog"><div class="w"><div class="eb">01 / Katalog</div><h2>Desain untuk setiap <em><i>cara mencintai.</i></em></h2>
+<div class="flt" id="ft"></div><div class="g" id="gd"></div></div></section>
+
+<section id="pesan" class="alt"><div class="w"><div class="eb">03 / Make it yours</div>
+<h2>Pesan dalam beberapa <em><i>langkah ringan.</i></em></h2>
+<p class="lead">Isi detail wedding, ulang tahun, aqiqah, gathering, atau acara perusahaanmu.</p>
+<div class="fm"><form id="f">
+<fieldset><div class="eb">Your story</div><h3>Detail nama &amp; acara</h3><div class="fl two">
+<label>Nama utama / tuan rumah<input name="n1" required placeholder="Raka / PT DiundangYuk"></label>
+<label>Nama pendamping / nama acara<input name="n2" placeholder="Alya / Annual Gathering"></label></div></fieldset>
+<fieldset><div class="eb">The occasion</div><h3>Detail acara</h3><div class="fl two">
+<label>Jenis acara<select name="jenis" required><option>Wedding</option><option>Ulang tahun</option><option>Aqiqah</option><option>Gathering</option><option>Acara perusahaan</option></select></label>
+<label>Desain pilihan<select name="desain" id="sd"></select></label>
+<label>Tanggal acara<input type="date" name="tgl" required></label><label>Waktu<input type="time" name="jam"></label></div>
+<div class="fl" style="margin-top:16px"><label>Lokasi acara<input name="lok" required placeholder="Nama gedung / alamat"></label>
+<label>Catatan tambahan<textarea name="cat" placeholder="Tema warna, urutan acara, link musik, dll."></textarea></label></div></fieldset>
+<fieldset><div class="eb">Package</div><h3>Pilih paket</h3><div class="pks" id="pk"></div></fieldset>
+<fieldset><div class="eb">Contact</div><h3>Data pemesan</h3><div class="fl two">
+<label>Nama pemesan<input name="pem" required autocomplete="name"></label><label>Nomor WhatsApp<input name="wa" type="tel" required placeholder="08xxxxxxxxxx" autocomplete="tel"></label></div>
+<div class="fl" style="margin-top:16px"><label>Email (opsional)<input name="em" type="email" autocomplete="email"></label></div></fieldset>
+<div class="tot"><div><span style="color:var(--mut)">Total pembayaran</span><br><strong id="tt">—</strong></div><button class="bt" id="sb" type="submit">Buat pesanan &amp; lanjut bayar →</button></div></form>
+<div class="ok" id="ok"></div></div></div></section>
+
+<section id="custom"><div class="w"><div class="bey"><div class="eb">Beyond the catalogue</div>
+<h2>Ingin desain sesuai <em><i>keinginanmu?</i></em></h2>
+<p>Punya konsep impian atau tema unik yang belum ada di katalog? Ceritakan pada art director kami dan wujudkan undangan digital yang benar-benar personal.</p>
+<div style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap"><span class="ch">Konsultasi 1-on-1</span><span class="ch">Revisi fleksibel</span><span class="ch">Prioritas 24–48 jam</span></div>
+<div class="num">08997428359</div>
+<div class="bs"><a class="bt au" id="cs" href="#" target="_blank" rel="noopener">💬 Hubungi customer service</a><a class="bt g" href="#pesan" data-custom>Upload referensi &amp; isi brief →</a></div></div>
+<div class="q"><div class="eb">✦ Lumina perspective</div><h3 style="margin-top:20px">“Desain terbaik bukan yang paling ramai. Ia yang membuat nama kalian <em><i>terasa pulang.</i></em>”</h3><p>— Editorial team, Lumina</p></div></div></section>
+</main>
+<footer id="kontak"><div class="w"><span>© <span id="yr"></span> DiundangYuk.id · Undangan digital</span><span>WhatsApp 08997428359</span></div></footer>
+<div id="ts" role="status"></div>
+<script>
+/* ====== PENGATURAN PEMILIK — edit bagian ini saja ====== */
+const CONFIG={
+  waNumber:"628997428359",          // nomor WhatsApp admin (format 62...)
+  web3formsKey:"",                  // access key dari web3forms.com → pesanan otomatis masuk email pemilik
+  ownerEmail:"",                    // opsional: tombol "kirim via email" untuk pelanggan
+  bank:[/* {name:"BCA",no:"1234567890",holder:"a.n. Nama Anda"} */],
+  qris:"",                          // alamat gambar QRIS, mis. "qris.png"
+  ewallet:"",                       // mis. "DANA / OVO / GoPay: 08xxxxxxxxxx a.n. Nama"
+  packages:[                        // harga CONTOH — ganti sesuai harga Anda. payLink: link pembayaran (Xendit/Midtrans/dll) opsional
+    {id:"katalog",name:"Katalog",price:99000,desc:"Pilih 1 desain dari katalog",payLink:""},
+    {id:"premium",name:"Premium",price:179000,desc:"Desain katalog + penyesuaian lanjutan",payLink:""},
+    {id:"custom",name:"Custom",price:349000,desc:"Desain khusus bersama art director",payLink:""}]
+};
+const DES=[
+ {id:"nirwana",n:"Nirwana",c:"wedding",s:"Royal gold · serif",a:"#c4a265",b:"#6f5a3a",f:"#fff"},
+ {id:"lumina",n:"Lumina",c:"wedding",s:"Ivory glow · serif",a:"#f1e6d2",b:"#c9b48a",f:"#3b2f1d"},
+ {id:"senja",n:"Senja",c:"wedding",s:"Rustic warm · earthy",a:"#8c6a52",b:"#4b3426",f:"#fff"},
+ {id:"samudra",n:"Samudra",c:"wedding",s:"Midnight navy · gold",a:"#3b4a6b",b:"#1a2238",f:"#e8d3a0"},
+ {id:"pelangi",n:"Pelangi",c:"ulangtahun",s:"Playful blue · rounded",a:"#4f8cf0",b:"#1f66e0",f:"#fff"},
+ {id:"kirana",n:"Kirana",c:"aqiqah",s:"Soft sage · minimal",a:"#c9d0c6",b:"#7d8b7c",f:"#1f2a1f"},
+ {id:"aurora",n:"Aurora",c:"gathering",s:"Modern dark · mono",a:"#2b2b33",b:"#0f0f14",f:"#e8d3a0"},
+ {id:"pradipa",n:"Pradipa",c:"perusahaan",s:"Corporate navy · clean",a:"#24406f",b:"#0e2347",f:"#fff"}];
+const CAT=[["all","Semua"],["wedding","Wedding"],["ulangtahun","Ulang tahun"],["aqiqah","Aqiqah"],["gathering","Gathering"],["perusahaan","Perusahaan"]];
+const $=s=>document.querySelector(s),rp=n=>"Rp"+n.toLocaleString("id-ID"),
+ esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let sel="",flt="all",fav=new Set();
+const toast=m=>{const t=$("#ts");t.textContent=m;t.classList.add("on");setTimeout(()=>t.classList.remove("on"),2200)};
+function cat(){
+ $("#ft").innerHTML=CAT.map(c=>`<button class="ch ${c[0]===flt?"on":""}" data-f="${c[0]}">${c[1]}</button>`).join("");
+ $("#gd").innerHTML=DES.filter(d=>flt==="all"||d.c===flt).map((d,i)=>`<article class="dc ${d.id===sel?"sel":""}"><div class="th" style="background:linear-gradient(150deg,${d.a},${d.b});color:${d.f}"><div><small>${esc(CAT.find(c=>c[0]===d.c)[1])}</small><b>${esc(d.n)}</b><small>The art of beginning</small></div></div>
+ <div class="bd"><div class="eb" style="font-size:.62rem">${esc(d.n)} · 0${DES.indexOf(d)+1}</div><div class="r"><span>${esc(d.s)}</span><button class="hr" data-h="${d.id}" aria-label="Favorit">${fav.has(d.id)?"♥":"♡"}</button></div>
+ <button class="bt ${d.id===sel?"":"g"}" style="justify-content:center;margin-top:8px" data-p="${d.id}">${d.id===sel?"✓ Terpilih":"Pilih desain"}</button></div></article>`).join("")}
+function pick(id){sel=id;$("#sd").value=id;$("#cn").hidden=!id;cat();toast(id?"Desain "+DES.find(d=>d.id===id).n+" dipilih":"Desain custom dipilih")}
+$("#ft").onclick=e=>{const b=e.target.closest("[data-f]");if(b){flt=b.dataset.f;cat()}};
+$("#gd").onclick=e=>{const p=e.target.closest("[data-p]"),h=e.target.closest("[data-h]");
+ if(p){pick(p.dataset.p);document.getElementById("pesan").scrollIntoView()}
+ if(h){fav.has(h.dataset.h)?fav.delete(h.dataset.h):fav.add(h.dataset.h);cat()}};
+$("#sd").innerHTML='<option value="">Custom / belum memilih</option>'+DES.map(d=>`<option value="${d.id}">${esc(d.n)} — ${esc(d.s)}</option>`).join("");
+$("#sd").onchange=e=>{sel=e.target.value;$("#cn").hidden=!sel;cat()};
+$("#pk").innerHTML=CONFIG.packages.map((p,i)=>`<label class="pk"><input type="radio" name="paket" value="${p.id}" ${i?"":"checked"}><b>${esc(p.name)}</b><em>${rp(p.price)}</em><br><span>${esc(p.desc)}</span></label>`).join("");
+const pkg=()=>CONFIG.packages.find(p=>p.id===(document.querySelector('input[name=paket]:checked')||{}).value)||CONFIG.packages[0];
+const upd=()=>{$("#tt").textContent=rp(pkg().price)};$("#pk").onchange=upd;upd();
+$("#mb").onclick=()=>$("#nv").classList.toggle("on");$("#nv").onclick=()=>$("#nv").classList.remove("on");
+$("#cb").onclick=()=>document.getElementById("pesan").scrollIntoView();
+document.querySelector("[data-custom]").onclick=()=>{$("#pk input[value=custom]").checked=true;pick("");upd()};
+$("#cs").href="https://wa.me/"+CONFIG.waNumber+"?text="+encodeURIComponent("Halo DiundangYuk.id, saya ingin konsultasi desain undangan custom.");
+$("#yr").textContent=new Date().getFullYear();
+$("#f").addEventListener("submit",async e=>{e.preventDefault();
+ const v=Object.fromEntries(new FormData(e.target)),p=pkg(),d=DES.find(x=>x.id===v.desain),
+ id="DY-"+Date.now().toString(36).toUpperCase().slice(-6),
+ txt=["*PESANAN BARU "+id+"*","Desain: "+(d?d.n:"Custom / belum memilih"),"Paket: "+p.name+" ("+rp(p.price)+")","Jenis acara: "+v.jenis,"Nama utama: "+v.n1,"Pendamping/acara: "+(v.n2||"-"),"Tanggal/Waktu: "+v.tgl+" "+(v.jam||""),"Lokasi: "+v.lok,"Catatan: "+(v.cat||"-"),"Pemesan: "+v.pem+" | WA "+v.wa+" | "+(v.em||"-")].join("\n");
+ const sb=$("#sb");sb.disabled=true;sb.textContent="Mengirim…";let mail=null;
+ if(CONFIG.web3formsKey){try{const c=new AbortController();setTimeout(()=>c.abort(),12000);
+  const r=await fetch("https://api.web3forms.com/submit",{method:"POST",signal:c.signal,headers:{"Content-Type":"application/json",Accept:"application/json"},
+  body:JSON.stringify(Object.assign({access_key:CONFIG.web3formsKey,subject:"Pesanan baru "+id+" — "+p.name,from_name:"DiundangYuk.id",name:v.pem,message:txt.replace(/\*/g,"")},v.em?{email:v.em}:{}))});
+  mail=(await r.json()).success===true}catch(_){mail=false}}
+ const wa="https://wa.me/"+CONFIG.waNumber+"?text="+encodeURIComponent(txt+"\n\nSaya sudah/akan melakukan pembayaran "+rp(p.price)+". Mohon dikonfirmasi."),
+ B=CONFIG.bank.filter(b=>b.no).map(b=>`<div><b>${esc(b.name)}</b> ${esc(b.no)} <span style="color:var(--mut)">${esc(b.holder||"")}</span></div>`).join(""),
+ pay=B||CONFIG.qris||CONFIG.ewallet||p.payLink;
+ const st=mail===true?"✓ Pesanan sudah masuk ke email pemilik.":"Selesaikan pesanan dengan menekan tombol WhatsApp di bawah, supaya admin langsung menerima detail pesananmu.";
+ $("#ok").innerHTML=`<div class="eb">Pesanan diterima</div><h3>Terima kasih, ${esc(v.pem)}!</h3><p style="color:var(--mut)">ID pesanan <b style="color:var(--ink)">${id}</b> · ${esc(st)}</p>
+ <div class="bx"><pre>${esc(txt.replace(/\*/g,""))}</pre></div>
+ <div class="bx"><div class="eb" style="margin-bottom:10px">Pembayaran</div><div class="sf" style="font-size:2rem">${rp(p.price)}</div>
+ ${B}${CONFIG.ewallet?`<div>${esc(CONFIG.ewallet)}</div>`:""}${CONFIG.qris?`<img src="${esc(CONFIG.qris)}" alt="QRIS" style="max-width:220px;border-radius:16px;margin-top:10px">`:""}
+ ${pay?"":`<p style="color:var(--mut)">Admin akan mengirim instruksi pembayaran (transfer / QRIS) lewat WhatsApp.</p>`}
+ ${p.payLink?`<a class="bt" style="margin-top:12px" href="${esc(p.payLink)}" target="_blank" rel="noopener">Bayar sekarang →</a>`:""}</div>
+ <p style="color:var(--mut);font-size:.9rem">Setelah membayar, kirim bukti pembayaran lewat WhatsApp. Undangan diproses 24–48 jam.</p>
+ <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px"><a class="bt au" href="${wa}" target="_blank" rel="noopener">💬 Konfirmasi &amp; kirim bukti via WhatsApp</a>
+ ${CONFIG.ownerEmail?`<a class="bt g" href="mailto:${esc(CONFIG.ownerEmail)}?subject=${encodeURIComponent("Pesanan "+id)}&body=${encodeURIComponent(txt.replace(/\*/g,""))}">✉ Kirim via email</a>`:""}
+ <button class="bt g" id="cp" type="button">Salin ringkasan</button><button class="bt g" id="nw" type="button">Pesanan baru</button></div>`;
+ $("#f").style.display="none";$("#ok").classList.add("on");sb.disabled=false;sb.textContent="Buat pesanan & lanjut bayar →";
+ $("#cp").onclick=()=>{try{navigator.clipboard.writeText(txt.replace(/\*/g,""));toast("Ringkasan disalin")}catch(_){toast("Salin manual dari kotak ringkasan")}};
+ $("#nw").onclick=()=>{$("#ok").classList.remove("on");$("#f").style.display="";$("#f").reset();sel="";$("#cn").hidden=true;upd();cat()};
+ document.getElementById("pesan").scrollIntoView()});
+cat();
+</script></body></html>
